@@ -39,7 +39,7 @@ Todo
 * Implement time delay model (minimize cost function, assess relationship) 
 
 # Issues/TODO
-See issues tracker
+See issues tracker at https://github.com/sbs87/coronavirus/issues
 
 # Licence
 Copyright 2020 Steven B Smith
