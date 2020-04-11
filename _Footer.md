@@ -1,2 +1,1 @@
-Copyright 2020 Steven B Smith, PhD
-stevenbsmith.net
+Copyright 2020 Steven B Smith, PhD; stevenbsmith.net
